@@ -1,0 +1,439 @@
+{
+  "course": "ES 3063: Introduction to Semiconductor Physics",
+  "original_upload_entries": 57,
+  "files": [
+    {
+      "original_name": "Lecture 1t doping (4).pptx",
+      "path": "materials/lectures/Lecture 1t doping (4).pptx",
+      "category": "lectures",
+      "bytes": 1136284,
+      "sha256": "03a3cb28e047a0da5a36c59ec4fd21644531087f1c0fba94fa5781884835d5f3"
+    },
+    {
+      "original_name": "Lecture 3 (2).pptx",
+      "path": "materials/lectures/Lecture 3 (2).pptx",
+      "category": "lectures",
+      "bytes": 1453019,
+      "sha256": "3e34d774ca0b1914e08f3e6b9c13e87036ab2f7375f99ea446e9b5c56f6bed76"
+    },
+    {
+      "original_name": "Lecture 9 rev(2) (1).pptx",
+      "path": "materials/lectures/Lecture 9 rev(2) (1).pptx",
+      "category": "lectures",
+      "bytes": 2837763,
+      "sha256": "3d0fd8138f05250e7866671583b2a669898ac6501ef6c910740a78185228ef51"
+    },
+    {
+      "original_name": "Lecture 36 (1).pptx",
+      "path": "materials/lectures/Lecture 36 (1).pptx",
+      "category": "lectures",
+      "bytes": 235119,
+      "sha256": "b60a5e130f4f8ec8bd638fb267dce07fe36cd66a8e167f42b9d8f332e412f5ab"
+    },
+    {
+      "original_name": "Lecture lecture28 (1).pptx",
+      "path": "materials/lectures/Lecture lecture28 (1).pptx",
+      "category": "lectures",
+      "bytes": 547178,
+      "sha256": "a392de3a1bfff990b02b3d2bb42c5647e6a1e193fc8c573c7a4bef08c19af5e3"
+    },
+    {
+      "original_name": "Lecture lecture 27 and 28 (2).pptx",
+      "path": "materials/lectures/Lecture lecture 27 and 28 (2).pptx",
+      "category": "lectures",
+      "bytes": 317191,
+      "sha256": "7c65c010a1a9068873b5bd278c82f609a6613cc7dc3a18131078c7e135ed1f94"
+    },
+    {
+      "original_name": "lecture 3 revised(1) (2).pptx",
+      "path": "materials/lectures/lecture 3 revised(1) (2).pptx",
+      "category": "lectures",
+      "bytes": 791304,
+      "sha256": "4b0448c9769eb0405beee9d530879e2f48f764a2a1980077652de86d938919d2"
+    },
+    {
+      "original_name": "3063 quiz 4 solution (1).pdf",
+      "path": "materials/quizzes/3063 quiz 4 solution (1).pdf",
+      "category": "quizzes",
+      "bytes": 598090,
+      "sha256": "a2021d45c6a28be0a4e01ed75c2b1dbed2a8f30059962df7ec5ad69db1813585"
+    },
+    {
+      "original_name": "p-n junction diode part 3a (1).pptx",
+      "path": "materials/lectures/p-n junction diode part 3a (1).pptx",
+      "category": "lectures",
+      "bytes": 563450,
+      "sha256": "21e96f457ea85b401233eb330e4923e4b4b98f33363fd95b5194ba8da81185d2"
+    },
+    {
+      "original_name": "Lecture 10 rev (1).pptx",
+      "path": "materials/lectures/Lecture 10 rev (1).pptx",
+      "category": "lectures",
+      "bytes": 589836,
+      "sha256": "d9e213e1b7acff583538c4a1a299242d2e363307c2ac1538c457fb37f129ce45"
+    },
+    {
+      "original_name": "Lecture 6(1) (1).pptx",
+      "path": "materials/lectures/Lecture 6(1) (1).pptx",
+      "category": "lectures",
+      "bytes": 277368,
+      "sha256": "b4f50a3bd85a6f3315f1d50e465266aa806316a8e754a140ef88269a16048c4c"
+    },
+    {
+      "original_name": "Lecture 3(1) (1).pptx",
+      "path": "materials/lectures/Lecture 3(1) (1).pptx",
+      "category": "lectures",
+      "bytes": 1454195,
+      "sha256": "9cd227f4f7834b864567564e501de3cd92de6e090c2a32f4424f9320975fd9cc"
+    },
+    {
+      "original_name": "Lecture 30 pn junction diode 2 (1).pptx",
+      "path": "materials/lectures/Lecture 30 pn junction diode 2 (1).pptx",
+      "category": "lectures",
+      "bytes": 422483,
+      "sha256": "2b282aa6ccf2b86210ebfe38da52a928018a42ad39eea5ea8adebaf2274e2794"
+    },
+    {
+      "original_name": "Lecture 25diffusion (1).pptx",
+      "path": "materials/lectures/Lecture 25diffusion (1).pptx",
+      "category": "lectures",
+      "bytes": 411586,
+      "sha256": "f7cc0b70d2587858e9bd92224c504fb10dc0121def9ed925bfb45c61413e03cd"
+    },
+    {
+      "original_name": "quiz 9 solution.webp",
+      "path": "materials/quizzes/quiz 9 solution.webp",
+      "category": "quizzes",
+      "bytes": 83612,
+      "sha256": "625d2aae5e3fc8ce4c9257710f5c822564c412f06ed7c110eed94c3a1024a62d",
+      "note": "Original chat image; filename retained, although the photographed sheet is headed Quiz 10."
+    },
+    {
+      "original_name": "P-n juction review (1).pptx",
+      "path": "materials/lectures/P-n juction review (1).pptx",
+      "category": "lectures",
+      "bytes": 320652,
+      "sha256": "f02035c0368b5310938f2abf175f48b2457d1076f2eec8e8dff8f649739f9706"
+    },
+    {
+      "original_name": "lecture 12 rev(1)(2) (1).pptx",
+      "path": "materials/lectures/lecture 12 rev(1)(2) (1).pptx",
+      "category": "lectures",
+      "bytes": 539325,
+      "sha256": "d21f7336f5cc85d8ddbc8889bc6e7b0fc50ca15f80adc346c502fb6b16d520ed"
+    },
+    {
+      "original_name": "suggested  HW 4 ES 3063.docx",
+      "path": "materials/homework/suggested  HW 4 ES 3063.docx",
+      "category": "homework",
+      "bytes": 13772,
+      "sha256": "33862d06db020d394fbba174b1756360f8b2a21e0a02dd3c42c52e14e237715c"
+    },
+    {
+      "original_name": "ES 3063 exam 1 solution 2026 (1).pdf",
+      "path": "materials/exams/ES 3063 exam 1 solution 2026 (1).pdf",
+      "category": "exams",
+      "bytes": 4528552,
+      "sha256": "431aaa98255da4afa5b4d697c5cb15a2d1a6e9de96d2e22f0afbe98ac83d9256"
+    },
+    {
+      "original_name": "Lecture 19 ES 3063 rev (5) (2).pptx",
+      "path": "materials/lectures/Lecture 19 ES 3063 rev (5) (2).pptx",
+      "category": "lectures",
+      "bytes": 672260,
+      "sha256": "563986e43a8b685a125bb5d01ae953f45cb388b99de12fe7259cb2aa46d3ba48"
+    },
+    {
+      "original_name": "Lecture 11 (2).pptx",
+      "path": "materials/lectures/Lecture 11 (2).pptx",
+      "category": "lectures",
+      "bytes": 390744,
+      "sha256": "283de1a54f33ec3bcce2a5a090a2c60d2b192ff96cdc13fd9ec0e1f515cfa3a8"
+    },
+    {
+      "original_name": "quiz 2 solution (1).pdf",
+      "path": "materials/quizzes/quiz 2 solution (1).pdf",
+      "category": "quizzes",
+      "bytes": 151358,
+      "sha256": "4ef84dbc9806fd31623568b6002a086025ad05a542d595f38b5bd5075d7b559e"
+    },
+    {
+      "original_name": "Lecture lecture 27 and 28 (1).pptx",
+      "path": "materials/lectures/Lecture lecture 27 and 28 (1).pptx",
+      "category": "lectures",
+      "bytes": 317191,
+      "sha256": "7c65c010a1a9068873b5bd278c82f609a6613cc7dc3a18131078c7e135ed1f94"
+    },
+    {
+      "original_name": "lecture 33 p-n junction diode(3) (1).pptx",
+      "path": "materials/lectures/lecture 33 p-n junction diode(3) (1).pptx",
+      "category": "lectures",
+      "bytes": 88360,
+      "sha256": "2480a0e7f6b59ae80b3d2c052301d2e404c31d2ff7ef800d86c40270d0a812c3"
+    },
+    {
+      "original_name": "quiz 9 solution.pdf",
+      "path": "materials/quizzes/quiz 9 solution.pdf",
+      "category": "quizzes",
+      "bytes": 226480,
+      "sha256": "1ffce1f67c49d7c0c00caec0aa71bfcad5ad25f4ebc2a2b4ab566828f9d40462"
+    },
+    {
+      "original_name": "Lecture 16 revised (1).pptx",
+      "path": "materials/lectures/Lecture 16 revised (1).pptx",
+      "category": "lectures",
+      "bytes": 750833,
+      "sha256": "677843ee6286bc049711e31afbf5ab220221ca56c5195ed923df490fa7193379"
+    },
+    {
+      "original_name": "p-n junction diode part 3 (1).pptx",
+      "path": "materials/lectures/p-n junction diode part 3 (1).pptx",
+      "category": "lectures",
+      "bytes": 1018753,
+      "sha256": "ab7123b4788b1c99845210f071fcc5a47a76afc39d7681ea5dca54af1ab78b40"
+    },
+    {
+      "original_name": "lecture 4 and 5 rev (1).pptx",
+      "path": "materials/lectures/lecture 4 and 5 rev (1).pptx",
+      "category": "lectures",
+      "bytes": 314797,
+      "sha256": "d3749635724e142c10c88e63ff9e941652a898b04a97cfbd4e0bec95bd585f94"
+    },
+    {
+      "original_name": "Lecture 15(3) (1).pptx",
+      "path": "materials/lectures/Lecture 15(3) (1).pptx",
+      "category": "lectures",
+      "bytes": 300984,
+      "sha256": "915b93a0c6e50f4cd36cc1cce641bfd9eebec7afb2d7d8c4300f97a0155f4ef3"
+    },
+    {
+      "original_name": "ES 3063 Exam 2 solution (1).pdf",
+      "path": "materials/exams/ES 3063 Exam 2 solution (1).pdf",
+      "category": "exams",
+      "bytes": 6800854,
+      "sha256": "5a651d9100ec40a34d7cd8608d50be06de6753316090eb818366040ee6cffa42"
+    },
+    {
+      "original_name": "suggested problems chapt 5.docx",
+      "path": "materials/homework/suggested problems chapt 5.docx",
+      "category": "homework",
+      "bytes": 13621,
+      "sha256": "23ab9dc4baa1a7ccf330c52dbba36416054778ff320abd518bcbc6b2a6b346f3"
+    },
+    {
+      "original_name": "Lecture 8(1) (1).pptx",
+      "path": "materials/lectures/Lecture 8(1) (1).pptx",
+      "category": "lectures",
+      "bytes": 630069,
+      "sha256": "389cc3fc6da641d8f67d858a2293715a108de464eddbfb6bf4f20eaac741747e"
+    },
+    {
+      "original_name": "suggested p[rob chapter 6.docx",
+      "path": "materials/homework/suggested p[rob chapter 6.docx",
+      "category": "homework",
+      "bytes": 26565,
+      "sha256": "ee9304eb66b41b01978f8c1eaebae2b698c2efccbaec2ed105436587e8bf7af8"
+    },
+    {
+      "original_name": "suggested  HW 4 ES 3063 (1).docx",
+      "path": "materials/homework/suggested  HW 4 ES 3063 (1).docx",
+      "category": "homework",
+      "bytes": 13772,
+      "sha256": "33862d06db020d394fbba174b1756360f8b2a21e0a02dd3c42c52e14e237715c"
+    },
+    {
+      "original_name": "Lecture 24rev(2) (1).pptx",
+      "path": "materials/lectures/Lecture 24rev(2) (1).pptx",
+      "category": "lectures",
+      "bytes": 478822,
+      "sha256": "ca575ea1351805a4da5b224ad8cd3172ff8eb8d4a27785af3f045491744825da"
+    },
+    {
+      "original_name": "suggested problems 1 and 2 chapers (2).docx",
+      "path": "materials/homework/suggested problems 1 and 2 chapers (2).docx",
+      "category": "homework",
+      "bytes": 14694,
+      "sha256": "1385b6a38412f39cd11ffe8d439975f2caf74c634887af093b7508b8cc2cc358"
+    },
+    {
+      "original_name": "suggested problems chapt 7.docx",
+      "path": "materials/homework/suggested problems chapt 7.docx",
+      "category": "homework",
+      "bytes": 17252,
+      "sha256": "637644c0a70d51db88cdd00a7291bb39aa987e9ca22eb7920078cbde654719b2"
+    },
+    {
+      "original_name": "Lecture 39 (1).pptx",
+      "path": "materials/lectures/Lecture 39 (1).pptx",
+      "category": "lectures",
+      "bytes": 199078,
+      "sha256": "ffb9305005c189eb96fc1ad5dc23321e46dfc9c0cc194bbdcb9cc40d7874d9b7"
+    },
+    {
+      "original_name": "Lecture 39.pptx",
+      "path": "materials/lectures/Lecture 39.pptx",
+      "category": "lectures",
+      "bytes": 509441,
+      "sha256": "5a8ae4287e8e2efbb9a9c30cafc8071f738c7b90435599f896fe9d990b90370d"
+    },
+    {
+      "original_name": "exam 3 key 3063.pdf",
+      "path": "materials/exams/exam 3 key 3063.pdf",
+      "category": "exams",
+      "bytes": 2278220,
+      "sha256": "95c63d4603ba938f56750ceeaa2630e7369bd6fc5138cb6eb104807c3e735a65"
+    },
+    {
+      "original_name": "Lecture 20 and 21 (1).pptx",
+      "path": "materials/lectures/Lecture 20 and 21 (1).pptx",
+      "category": "lectures",
+      "bytes": 461764,
+      "sha256": "33d2d6f24934212cc652a1050bccc78a7beb963852d485e3a4af39d11d6f0195"
+    },
+    {
+      "original_name": "ES 3063 Quiz1solution-1.docx",
+      "path": "materials/quizzes/ES 3063 Quiz1solution-1.docx",
+      "category": "quizzes",
+      "bytes": 561949,
+      "sha256": "b6a178111d6a9c8441ae0e2118baaa984f272a8797ad81a1fcd561125fa445a1"
+    },
+    {
+      "original_name": "quiz 3 solution.pdf",
+      "path": "materials/quizzes/quiz 3 solution.pdf",
+      "category": "quizzes",
+      "bytes": 847308,
+      "sha256": "f9f5f19ed0e9e7b4c9f8b91f83895bcecacad7d619484f07211ec97643aca794"
+    },
+    {
+      "original_name": "ES 3063 lecture 2 rev (2).pptx",
+      "path": "materials/lectures/ES 3063 lecture 2 rev (2).pptx",
+      "category": "lectures",
+      "bytes": 6360943,
+      "sha256": "e3107100489c34921f8ed18451043f2c052fb3c9f65d9e39bee99cb5c2aedf5b"
+    },
+    {
+      "original_name": "Lecture 23 Diffusion and Drift  (1).pptx",
+      "path": "materials/lectures/Lecture 23 Diffusion and Drift  (1).pptx",
+      "category": "lectures",
+      "bytes": 433471,
+      "sha256": "f752c872b52691ebaae8b0adeae953acb541f1b9dddf456acd1f6e60b9540f4b"
+    },
+    {
+      "original_name": "ES 3063 Homework 6.docx",
+      "path": "materials/homework/ES 3063 Homework 6.docx",
+      "category": "homework",
+      "bytes": 12753,
+      "sha256": "7a234e5b8e83743f3c24c434229f2a622b9d3262e2b46062d96cb08438b0aed7"
+    },
+    {
+      "original_name": "26192072.pdf",
+      "path": "materials/reference/26192072.pdf",
+      "category": "reference",
+      "bytes": 14027352,
+      "sha256": "aa8cc4f784fb6d2d423a29986164aa32b24b07ecf1d6507671312724caeca610"
+    },
+    {
+      "original_name": "lecture 17  (3).pptx",
+      "path": "materials/lectures/lecture 17  (3).pptx",
+      "category": "lectures",
+      "bytes": 475119,
+      "sha256": "2a450c721b15d29517ce2744d8ea11ce29af43731bae03fc2a17fe73611ba125"
+    },
+    {
+      "original_name": "ES 3063 equations and formulas(1).pdf",
+      "path": "materials/reference/ES 3063 equations and formulas(1).pdf",
+      "category": "reference",
+      "bytes": 849507,
+      "sha256": "5c636f9f33ef70beb0aab506727cbfb0c26a416df376e16cd1e18ba0c437c92e",
+      "note": "Recovered from the identical formula-sheet copy; the original chat recorded both as duplicate files of 849,507 bytes."
+    },
+    {
+      "original_name": "Lecture 15(1) (1).pptx",
+      "path": "materials/lectures/Lecture 15(1) (1).pptx",
+      "category": "lectures",
+      "bytes": 436753,
+      "sha256": "43286c393217d4297fcad8a90198f34f0c00046531df2efa61506be209328fab"
+    },
+    {
+      "original_name": "ES 3063 Quiz 11 solution.docx",
+      "path": "materials/quizzes/ES 3063 Quiz 11 solution.docx",
+      "category": "quizzes",
+      "bytes": 64209,
+      "sha256": "2346ff5382598d2bc43509e7992bd4f94b5c5f1a1ff0e3d12342554dcd97bce1"
+    },
+    {
+      "original_name": "ES 3063 equations and formulas.pdf",
+      "path": "materials/reference/ES 3063 equations and formulas.pdf",
+      "category": "reference",
+      "bytes": 849507,
+      "sha256": "5c636f9f33ef70beb0aab506727cbfb0c26a416df376e16cd1e18ba0c437c92e"
+    },
+    {
+      "original_name": "Lecture 6 (1).pptx",
+      "path": "materials/lectures/Lecture 6 (1).pptx",
+      "category": "lectures",
+      "bytes": 658029,
+      "sha256": "4b376b7c5d3fabc433e8a82035e3c23416f4b17856b4b9d30d67377cda12272c"
+    },
+    {
+      "original_name": "3063 quiz 4 solution.pdf",
+      "path": "materials/quizzes/3063 quiz 4 solution.pdf",
+      "category": "quizzes",
+      "bytes": 598090,
+      "sha256": "a2021d45c6a28be0a4e01ed75c2b1dbed2a8f30059962df7ec5ad69db1813585"
+    },
+    {
+      "original_name": "ES 3063 Quiz10 key.docx",
+      "path": "materials/quizzes/ES 3063 Quiz10 key.docx",
+      "category": "quizzes",
+      "bytes": 32105,
+      "sha256": "912fb1f48513c4899aa3287ab236636fd0a8c7f103fa6b96c594a35db0f8fdf7"
+    },
+    {
+      "original_name": "EE4273_Chapter 10_Logical and Physical Topologies_Part2(1).pdf",
+      "path": "materials/other/EE4273_Chapter 10_Logical and Physical Topologies_Part2(1).pdf",
+      "category": "other",
+      "bytes": 1024453,
+      "sha256": "90534eb360f3d22473db15eda12a8b15f95abb0811dca97b1413faae790c7e32"
+    },
+    {
+      "original_name": "Lecture lecture 25 and 26 (2).pptx",
+      "path": "materials/lectures/Lecture lecture 25 and 26 (2).pptx",
+      "category": "lectures",
+      "bytes": 419841,
+      "sha256": "926e6ee258c078b9d9473ac286619d85574e6c5e27169f1f5fe56e97b56e9614"
+    }
+  ],
+  "study_artifacts": [
+    {
+      "path": "ES3063_Final_Concept_Flashcards.html",
+      "bytes": 297122,
+      "sha256": "21f0f773a936b59279c0666b7e1dd1cc94d7614c56a867c15bbf310c2cde3c4d"
+    },
+    {
+      "path": "study/originals/ES3063_Final_Concept_Flashcards.html",
+      "bytes": 297363,
+      "sha256": "72470cbeef51304f39fe5a4ac33a329c08777c6a1e4f2e7cde9a5774928d0e20"
+    },
+    {
+      "path": "study/ES3063_Comprehensive_Final_Review.pdf",
+      "bytes": 639071,
+      "sha256": "1515f8d238ca416e2ed9dd4f1611df10aea174481bed891b30b45f27a1539150"
+    },
+    {
+      "path": "study/ES3063_Comprehensive_Final_Computational_Practice.pdf",
+      "bytes": 187125,
+      "sha256": "0fb5a3b82ec9e3cd8391f51e6e99f77368d207b863857d1e06391939aa1525fa"
+    },
+    {
+      "path": "study/practice/problems.txt",
+      "bytes": 26406,
+      "sha256": "7f495262c174ccd804981bfb5550e372d39f109d6ad1aad811ecbe3ad0e575ab"
+    },
+    {
+      "path": "study/practice/build.py",
+      "bytes": 12127,
+      "sha256": "929bd637d80b9ca81398fca275458467539f91e21bfc3d681b95742dee1cb134"
+    }
+  ]
+}

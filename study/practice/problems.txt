@@ -1,0 +1,198 @@
+## Crystals | Chapters 1–2
+@ Diamond-cubic unit cell
+Silicon has a diamond-cubic lattice constant a = 0.543 nm and molar mass M = 28.0855 g/mol. Determine the atoms per conventional cell, the number of atoms per cm³, the mass density, and the nearest-neighbor distance. Use N_{Av} = 6.022 × 10^{23} mol^{−1}.
+> The FCC cell has 8(1/8) + 6(1/2) = 4 lattice points. With two Si atoms per basis, the cell contains 8 atoms.
+> a = 5.43 × 10^{−8} cm, so N = 8/a³ = 5.00 × 10^{22} cm^{−3}. Then mass density ρ_{m} = NM/N_{Av} = 2.33 g/cm³.
+> The nearest-neighbor displacement is (a/4,a/4,a/4). Its length is √3 a/4 = 0.235 nm.
+@ Packing fraction
+A monatomic BCC metal has hard-sphere atomic radius r = 0.124 nm. Find the lattice constant a and the fraction of the conventional cell occupied by atoms. Assume nearest neighbors touch.
+> Atoms touch along the body diagonal, which spans four radii. Thus √3 a = 4r and a = 0.286 nm.
+> The conventional BCC cell has 2 atoms. Fraction = 2(4πr³/3)/a³ = π√3/8 = 0.680, or 68.0%.
+@ Miller indices and directions
+In a cubic cell with a = 0.420 nm, a plane intercepts the axes at (2a, a, ∞). Find its Miller indices and its interplanar spacing. Also index the direction from (a, 0, a/2) to (0, a/2, a/2), using a bar over any negative index.
+> Divide the intercepts by a to get (2,1,∞). Reciprocals are (1/2,1,0). Multiply by 2 to get (120).
+> d_{120} = a/√(1²+2²+0²) = 0.188 nm.
+> The displacement divided by a is (−1,1/2,0). Multiply by 2 to get [2̅10], with the bar on the 2.
+@ Planar and linear density
+A monatomic FCC crystal has a = 0.360 nm. Calculate the planar density of the (100) face and the linear density along a [110] face diagonal. Count only atom centers on the selected plane or line.
+> A square (100) repeat area of a² contains four quarter-shared corners and one face center, or 2 atoms. PD = 2/a² = 1.54 × 10^{15} cm^{−2}.
+> The [110] face diagonal has length a√2. Its two half-shared endpoints and face center count as 2 atoms. LD = 2/(a√2) = 3.93 × 10^{7} cm^{−1}.
+## Photons and quantum mechanics | Chapter 2
+@ Photoelectric effect
+Light with wavelength 365 nm strikes a metal with work function 2.45 eV. Determine the photon energy, the maximum photoelectron kinetic energy, the stopping-voltage magnitude, and the longest wavelength that can eject an electron.
+> E_{γ} = hc/λ = 1240/365 = 3.40 eV. Then K_{max} = E_{γ} − ϕ = 0.947 eV.
+> q|V_{s}| = K_{max}, so |V_{s}| = 0.947 V. At threshold K_{max} = 0, so λ_{max} = 1240/2.45 = 506 nm.
+@ Compton scattering
+An X-ray photon of wavelength 0.0710 nm scatters through 120° from an electron initially at rest. Use h/(m_{0}c) = 0.002426 nm. Find the outgoing wavelength and the kinetic energy transferred to the electron.
+> Δλ = [h/(m_{0}c)](1 − cos 120°) = 0.003639 nm. Then λ′ = 0.074639 nm.
+> The recoil electron gains the photon energy loss. K = 1240(1/0.0710 − 1/0.074639) eV = 851 eV.
+@ Matter waves and uncertainty
+A nonrelativistic electron accelerates from rest through a potential difference of magnitude 90.0 V. Find its de Broglie wavelength. If its position subsequently has uncertainty Δx = 0.100 nm, find the minimum momentum uncertainty and its ratio to the momentum calculated from the acceleration.
+> K = q(90.0 V) = 1.442 × 10^{−17} J. Then p = √(2m_{0}K) = 5.13 × 10^{−24} kg·m/s and λ = h/p = 0.129 nm.
+> Δp_{min} = ℏ/(2Δx) = 5.28 × 10^{−25} kg·m/s, so Δp_{min}/p = 0.103.
+@ Infinite-well energies
+An electron with mass m_{0} is confined to a 1.80 nm infinite square well. Find E_{1}, E_{3}, and the emitted photon wavelength for the n = 3 → 1 transition. Then find the width that would give twice the original E_{1}.
+> E_{1} = π²ℏ²/(2m_{0}L²) = 0.116 eV. E_{3} = 9E_{1} = 1.05 eV.
+> E_{γ} = (9 − 1)E_{1} ≈ 0.929 eV, giving λ = 1240/E_{γ} ≈ 1.34 μm.
+> E_{1} ∝ L^{−2}. Doubling the energy means L′ = L/√2 = 1.27 nm.
+@ Wavefunction normalization and probability
+In an infinite well of width L = 2.00 nm, ψ(x) = A sin(2πx/L) for 0 ≤ x ≤ L and zero outside. Take A > 0. Find A in nm^{−1/2}, the internal node, and the probability of measuring 0 ≤ x ≤ L/8.
+> Normalize with 1 = A²∫₀ᴸ sin²(2πx/L) dx = A²L/2. Thus A = √(2/L) = 1.00 nm^{−1/2}. The internal node is at L/2 = 1.00 nm.
+> Integrate the normalized density from zero to b = L/8. P = b/L − sin(4πb/L)/(4π) = 1/8 − 1/(4π) = 0.0454.
+@ Three-region Schrödinger equation [E1]
+An electron with mass m_{0} and energy 0.35 eV is incident from the left. The potential is 0 eV for x < 0, 0.85 eV for 0 ≤ x ≤ a, and 0.10 eV for x > a, with a = 0.70 nm. Write the solution in each region, calculate the three wave numbers or decay constants, and give the four matching equations. Estimate the barrier exponential exp(−2κa).
+> Use k = √[2m_{0}(E−V)]/ℏ where E > V and κ = √[2m_{0}(V−E)]/ℏ in the barrier, with energies in joules. k_{I} = 3.03 × 10^{9}, κ = 3.62 × 10^{9}, k_{III} = 2.56 × 10^{9} m^{−1}.
+> Use ψ_{I} = Ae^{ik_{I}x} + Be^{−ik_{I}x}, ψ_{II} = Ce^{κx} + De^{−κx}, and ψ_{III} = Fe^{ik_{III}(x−a)}. The far-right wave travels away from the barrier.
+> At x = 0, A + B = C + D and ik_{I}(A − B) = κ(C − D).
+> At x = a, Ce^{κa} + De^{−κa} = F and κ(Ce^{κa} − De^{−κa}) = ik_{III}F.
+> exp(−2κa) = 0.00629. This is the barrier suppression factor. The exact transmission also depends on matching and on the incident and transmitted fluxes.
+@ Finite-well ground state
+A symmetric finite well has V = 0 for |x| < a and V = 0.80 eV outside, where a = 0.50 nm. For an electron of mass m_{0}, use the even ground-state equation k tan(ka) = κ, with k² = 2m_{0}E/ℏ² and κ² = 2m_{0}(0.80 eV − E)/ℏ². Find the ground-state E and the tail decay length 1/κ.
+> Let z = ka and P = a√(2m_{0}V_{0})/ℏ = 2.290. The equation becomes z tan z = √(P² − z²). The ground-state root is on 0 < z < π/2.
+> A numerical solve gives z ≈ 1.080. Then E = V_{0}(z/P)² ≈ 0.178 eV and κ = √(P² − z²)/a ≈ 4.04 nm^{−1}, so 1/κ ≈ 0.247 nm.
+## Band structure and carrier statistics | Chapters 3–4
+@ Effective mass and group velocity [E1]
+A parabolic valence band has a maximum at k = 0. At k = +1.50 × 10^{9} m^{−1}, its energy is 0.270 eV below that maximum. Find the valence electron’s effective mass in units of m_{0}, the corresponding hole mass, and the electron’s group velocity at the stated k.
+> Write E = E_{v} − αk². Then α = (0.270q)/(1.50 × 10^{9})² = 1.92 × 10^{−38} J·m². The curvature is −2α.
+> m_{e}^{*} = ℏ²/(−2α) = −0.318m_{0}. The hole mass is +0.318m_{0}.
+> v_{g} = (1/ℏ)dE/dk = −2αk/ℏ = −5.47 × 10^{5} m/s.
+@ Bandgap and optical wavelength
+A direct-gap semiconductor has E_{c} = 1.44 eV and E_{v} = 0.12 eV on a common reference. Its extrema are at the same k. Find E_{g} and the longest wavelength for direct interband absorption in this model. Does 980 nm light meet the threshold?
+> E_{g} = E_{c} − E_{v} = 1.32 eV. The edge is at λ_{max} = 1240/1.32 = 939 nm.
+> A 980 nm photon carries 1240/980 = 1.27 eV, which is below the 1.32 eV threshold.
+@ Density of states
+Two 3D parabolic conduction bands have the same valley degeneracy. The density-of-states mass in material B is 1.60 times that in material A. Find g_{B}/g_{A} when B is evaluated 0.090 eV above its edge and A is evaluated 0.040 eV above its edge.
+> Use g ∝ (m_{DOS}^{*})^{3/2}√(E−E_{c}). The common prefactor and valley degeneracy cancel.
+> g_{B}/g_{A} = (1.60)^{3/2}√(0.090/0.040) = 3.04.
+@ Fermi–Dirac occupancy
+At 350 K, a state sits 0.0750 eV above E_{F}. Find its probability of being occupied by an electron, its probability of being empty, and the energy relative to E_{F} at which occupancy is 1.00%.
+> k_{B}T = (8.61733 × 10^{−5})(350) = 0.03016 eV. Thus f = 1/[1 + exp(0.0750/0.03016)] = 0.0768 and 1 − f = 0.923.
+> exp[(E−E_{F})/(k_{B}T)] = 1/f − 1. For f = 0.0100, E − E_{F} = k_{B}T ln 99 = 0.139 eV.
+@ Effective densities of states and intrinsic level
+A model semiconductor has N_{c} = 2.80 × 10^{19} cm^{−3} and N_{v} = 1.20 × 10^{19} cm^{−3} at 300 K. Assume fixed effective masses and E_{g} = 1.12 eV. At 360 K find N_{c}, N_{v}, n_{i}, the offset E_{i} − (E_{c}+E_{v})/2, and the equilibrium p_{0} for a separate sample with E_{F} − E_{v} = 0.300 eV.
+> Multiply each effective DOS by (360/300)^{3/2} = 1.315. Thus N_{c} = 3.68 × 10^{19}, N_{v} = 1.58 × 10^{19} cm^{−3}. Also k_{B}T = 0.03102 eV.
+> n_{i} = √(N_{c}N_{v}) exp[−E_{g}/(2k_{B}T)] = 3.49 × 10^{11} cm^{−3}. Use these model inputs for this problem.
+> Equating intrinsic electron and hole densities gives E_{i} − (E_{c}+E_{v})/2 = (k_{B}T/2) ln(N_{v}/N_{c}) = −0.0131 eV.
+> In the separate sample, p_{0} = N_{v} exp[−(E_{F}−E_{v})/(k_{B}T)] = 9.96 × 10^{14} cm^{−3}.
+@ Compensated doping near intrinsic
+At the stated temperature, a nondegenerate semiconductor has n_{i} = 2.00 × 10^{13} cm^{−3} and k_{B}T = 0.0345 eV. Fully ionized dopants give N_{D} = 6.00 × 10^{13} and N_{A} = 8.00 × 10^{13} cm^{−3}. Find the exact n_{0}, p_{0}, and E_{F} − E_{i}.
+> Charge neutrality gives p_{0} − n_{0} = N_{A} − N_{D} = 2.00 × 10^{13} cm^{−3} = d. Substitute n_{0} = p_{0} − d into p_{0}n_{0} = n_{i}².
+> The positive root is p_{0} = [d + √(d² + 4n_{i}²)]/2 = 3.24 × 10^{13} cm^{−3}. Then n_{0} = 1.24 × 10^{13} cm^{−3}.
+> E_{F} − E_{i} = −k_{B}T ln(p_{0}/n_{i}) = −0.0166 eV.
+@ Bandgap from two resistivities [E2]
+An intrinsic sample has resistivity ρ_{1} = 84.0 Ω·cm at T_{1} = 310 K and ρ_{2} = 6.00 Ω·cm at T_{2} = 355 K. Assume fixed bandgap, effective masses, and mobility sum. Infer E_{g}, including the T^{3/2} factor in n_{i}(T).
+> In intrinsic material σ = qn_{i}(μ_{n}+μ_{p}). The given values are resistivities. Taking reciprocals gives n_{i,2}/n_{i,1} = σ_{2}/σ_{1} = (1/6)/(1/84) = 84/6 = 14.
+> Divide n_{i}(T) = BT^{3/2} exp[−E_{g}/(2k_{B}T)] at the two temperatures. Then 14 = (355/310)^{3/2} exp{[E_{g}/(2k_{B})](1/310−1/355)}.
+> Take ln after dividing by the temperature factor. E_{g} = 2k_{B} ln[14/(355/310)^{3/2}]/(1/310−1/355) = 1.03 eV.
+## Transport and electrical measurements | Chapter 5
+@ Compensated silicon resistor design [E2]
+Design a p-type Si bar at 300 K with R = 8.00 kΩ and V = 4.00 V. The operating current density is J = 32.0 A/cm² and field magnitude is E = 80.0 V/cm. It already contains N_{D} = 4.00 × 10^{15} cm^{−3}. Find its length, cross-sectional area, and required N_{A}. The relevant mobility curve can be approximated by μ_{p} = 400 cm²/(V·s) for N_{A} + N_{D} between 1.0 × 10^{16} and 2.0 × 10^{16} cm^{−3}. Verify that range.
+> I = V/R = 0.500 mA. Then L = V/E = 0.0500 cm and A = I/J = 1.56 × 10^{−5} cm².
+> σ = J/E = 0.400 S/cm. For this p-type bar, σ ≈ qμ_{p}p_{0}, so p_{0} ≈ 6.24 × 10^{15} cm^{−3}.
+> Full ionization gives N_{A} ≈ p_{0} + N_{D} = 1.02 × 10^{16} cm^{−3}. Total impurity density is 1.42 × 10^{16} cm^{−3}, within the mobility range.
+@ Signed drift and diffusion currents
+At a point in Si at 300 K, n = 3.0 × 10^{15}, p = 2.0 × 10^{14} cm^{−3}, and E_{x} = −2.0 V/cm. Locally dn/dx = +4.0 × 10^{17} and dp/dx = +6.0 × 10^{16} cm^{−4}. Use μ_{n} = 1100 and μ_{p} = 400 cm²/(V·s). Find D_{n}, D_{p}, all four signed contributions to conventional current density, and the net J.
+> The Einstein relation gives D_{n} = μ_{n}V_{T} = 28.5 and D_{p} = μ_{p}V_{T} = 10.4 cm²/s.
+> Electron drift is qnμ_{n}E = −1.06 A/cm². Electron diffusion is +qD_{n}dn/dx = +1.83 A/cm².
+> Hole drift is qpμ_{p}E = −0.0256 A/cm². Hole diffusion is −qD_{p}dp/dx = −0.0996 A/cm². Using unrounded contributions gives J = +0.643 A/cm².
+@ Equilibrium field from a doping gradient
+An n-type sample at 300 K has n(x) = n(0) exp(x/L) with L = 100 μm over the interval of interest. It is in thermal equilibrium. Find the electric field E_{x} and the electrostatic potential difference ϕ(200 μm) − ϕ(0).
+> Set J_{n} = qnμ_{n}E + qD_{n}dn/dx = 0. Since dn/dx = n/L, E = −D_{n}/(μ_{n}L) = −V_{T}/L = −2.59 V/cm.
+> ϕ(b) − ϕ(0) = −∫E dx. The field is constant over b = 0.0200 cm, so the potential rises by 0.0518 V.
+@ Hall effect and mobility
+A slab has thickness 0.200 mm along the magnetic field. The longitudinal current is +2.00 mA, the field is +0.500 T, and the Hall voltage is −0.625 mV using wiring defined by R_{H} = V_{H}t/(IB). The longitudinal resistivity is 0.150 Ω·cm. Assuming one dominant carrier and Hall factor 1, determine its type, concentration, and mobility.
+> In SI units, R_{H} = (−0.000625)(0.000200)/[(0.00200)(0.500)] = −1.25 × 10^{−4} m³/C. The negative sign identifies electron conduction.
+> n = 1/(q|R_{H}|) = 4.99 × 10^{22} m^{−3} = 4.99 × 10^{16} cm^{−3}.
+> Convert |R_{H}| to 125 cm³/C. Then μ_{n} = |R_{H}|/ρ = 833 cm²/(V·s).
+## Excess carriers and recombination | Chapter 6
+@ Optical generation, buildup, and decay
+A 20.0 μm semiconductor slab absorbs 60.0% of an incident photon flux of 4.00 × 10^{16} cm^{−2}s^{−1}. Each absorbed photon generates one electron–hole pair. Treat the generation as uniform, with τ = 2.00 μs and zero initial excess. Turn the light on for 3.00 μs, then off. Find the generation rate per volume, the excess at turn-off, and the excess 4.00 μs later.
+> Multiply incident flux by the absorbed fraction and divide by thickness. G = 0.600(4.00 × 10^{16})/(2.00 × 10^{−3}) = 1.20 × 10^{19} cm^{−3}s^{−1}.
+> The steady excess for continuous illumination would be Gτ = 2.40 × 10^{13} cm^{−3}. At turn-off, Δ = Gτ[1 − exp(−3.00/2.00)] = 1.86 × 10^{13} cm^{−3}.
+> During the next 4.00 μs, the sample has excess generation zero. Δ = Δ_{off} exp(−4.00/2.00) = 2.52 × 10^{12} cm^{−3}.
+@ Continuity equation at a point
+In Si, the conventional hole current density increases from +0.0100 to +0.0140 A/cm² across a short 20.0 μm interval with a linear current profile. Within the interval, excess generation is G = 4.00 × 10^{19} cm^{−3}s^{−1}. At the midpoint, Δp = 3.00 × 10^{13} cm^{−3} and τ_{p} = 1.50 μs. Find the instantaneous ∂Δp/∂t and state whether excess holes are increasing or decreasing.
+> ∂J_{p}/∂x = (0.0140−0.0100)/(0.00200 cm) = +2.00 A/cm³. Net excess recombination is Δp/τ_{p} = 2.00 × 10^{19} cm^{−3}s^{−1}.
+> Hole balance gives ∂Δp/∂t = −(1/q)∂J_{p}/∂x + G − Δp/τ_{p}. Substituting gives −1.25 × 10^{19} + 4.00 × 10^{19} − 2.00 × 10^{19} = +7.52 × 10^{18} cm^{−3}s^{−1}. Excess holes are increasing.
+@ Ambipolar mobility and diffusion [E3]
+In illuminated Si at 300 K, the local total concentrations are n = 8.00 × 10^{15} and p = 2.00 × 10^{15} cm^{−3}. Use μ_{n} = 1100 and μ_{p} = 420 cm²/(V·s). Calculate D_{n}, D_{p}, D_{a}, and signed μ_{a} in the convention ∂Δ/∂t = D_{a}Δ″ + μ_{a}EΔ′ + … . Also give the corresponding low-injection limits for an n-type sample.
+> D_{n} = μ_{n}V_{T} = 28.49 and D_{p} = μ_{p}V_{T} = 10.878 cm²/s. Use total n and p in the ambipolar expressions.
+> D_{a} = (μ_{n}nD_{p} + μ_{p}pD_{n})/(μ_{n}n + μ_{p}p) = 12.4 cm²/s.
+> μ_{a} = μ_{n}μ_{p}(p−n)/(μ_{n}n + μ_{p}p) = −288 cm²/(V·s). For n ≫ p, the expressions reduce to D_{p} and −μ_{p} in the specified PDE convention.
+@ Diffusion length and spatial boundary conditions
+A field-free semiconductor has minority-carrier D = 24.0 cm²/s and τ = 0.500 μs. A source maintains Δ(0) = 4.00 × 10^{12} cm^{−3}. Find L and the steady excess at x = 20.0 μm for (a) a semi-infinite sample with zero excess far away and (b) a 60.0 μm sample with a perfectly recombining contact, Δ(60.0 μm) = 0. Neglect bulk generation.
+> Steady continuity gives DΔ″ − Δ/τ = 0. L = √(Dτ) = 0.00346 cm = 34.6 μm.
+> (a) Enforce the distant boundary with Δ(x) = Δ(0)e^{−x/L}. At 20.0 μm the excess is 2.25 × 10^{12} cm^{−3}.
+> (b) With thickness w, the solution satisfying both boundaries is Δ(x) = Δ(0) sinh[(w−x)/L]/sinh(w/L). Substitute w = 60.0 μm and x = 20.0 μm to get 2.09 × 10^{12} cm^{−3}.
+@ Haynes–Shockley pulse
+An excess-carrier pulse travels 3.00 mm in 20.0 μs under a field of magnitude 50.0 V/cm. Its Gaussian spatial standard deviation grows from 20.0 to 200 μm during travel. Its integrated excess falls to 40.0% of its initial value. Find the mobility magnitude, diffusivity, and lifetime.
+> |v| = d/t = 0.300/(20.0 × 10^{−6}) = 1.50 × 10^{4} cm/s, so μ = |v|/|E| = 300 cm²/(V·s).
+> The variance grows by 2Dt. With spatial widths 0.00200 and 0.0200 cm, D = (0.0200² − 0.00200²)/(2t) = 9.90 cm²/s.
+> At fixed cross section the pulse integral tracks surviving carriers. 0.400 = e^{−t/τ}, so τ = −t/ln(0.400) = 21.8 μs.
+@ Quasi-Fermi levels and injection level
+At 300 K, n-type Si has equilibrium n_{0} = 2.00 × 10^{15} cm^{−3}. Illumination creates equal excess densities Δn = Δp = 3.00 × 10^{13} cm^{−3}. Find E_{Fn} − E_{i}, E_{Fp} − E_{i}, the splitting, and the ratio of the excess to the equilibrium majority density.
+> p_{0} = n_{i}²/n_{0} = 1.125 × 10^{5} cm^{−3}. Use total n = 2.03 × 10^{15} and p ≈ 3.00 × 10^{13} cm^{−3}.
+> E_{Fn} − E_{i} = k_{B}T ln(n/n_{i}) = +0.306 eV. E_{Fp} − E_{i} = −k_{B}T ln(p/n_{i}) = −0.197 eV.
+> E_{Fn} − E_{Fp} = 0.503 eV. Δn/n_{0} = 0.0150, consistent with low-level injection.
+@ Trap lifetime and dielectric relaxation
+In low-injection p-type Si, electron capture by traps sets the minority lifetime. Use trap density N_{t} = 5.00 × 10^{13} cm^{−3}, electron capture coefficient c_{n} = 5.00 × 10^{−8} cm³/s, and conductivity σ = 0.0200 S/cm. Find τ_{n}, the net excess recombination rate at Δn = 8.00 × 10^{12} cm^{−3}, and the dielectric relaxation time for a small net charge disturbance.
+> The trap capture rate constant is c_{n}N_{t} = 2.50 × 10^{6} s^{−1}, so τ_{n} = 1/(c_{n}N_{t}) = 0.400 μs.
+> The low-injection net excess recombination rate is Δn/τ_{n} = 2.00 × 10^{19} cm^{−3}s^{−1}.
+> Dielectric relaxation has τ_{d} = ε_{Si}/σ = 5.18 × 10^{−11} s = 51.8 ps.
+@ Surface recombination
+A 100 μm slab has two identical surfaces. At both surfaces the excess carrier density is 2.50 × 10^{13} cm^{−3} and the surface recombination velocity is 250 cm/s. Assuming the excess stays nearly uniform through the slab and bulk recombination is negligible, find the recombination flux at one surface and the effective surface-limited lifetime.
+> For each surface, flux = SΔ = (250)(2.50 × 10^{13}) = 6.25 × 10^{15} cm^{−2}s^{−1}.
+> Excess stored per unit slab area is Δw. The total loss per unit area is 2SΔ. Their ratio gives τ_{surf} = w/(2S) = 0.0100/(500) = 20.0 μs.
+## Junction electrostatics and capacitance | Chapter 7
+@ Equilibrium abrupt junction
+A Si abrupt junction at 300 K has N_{A} = 3.00 × 10^{16} and N_{D} = 6.00 × 10^{15} cm^{−3}. The p side is left of x = 0. Find V_{bi}, total depletion width W, the two depletion widths x_{p} and x_{n}, and the signed electric field at x = 0.
+> V_{bi} = V_{T} ln(N_{A}N_{D}/n_{i}²) = 0.710 V. Use N_{eff} = N_{A}N_{D}/(N_{A}+N_{D}) = 5.00 × 10^{15} cm^{−3}.
+> W = √[2ε_{Si}V_{bi}/(qN_{eff})] = 4.28 × 10^{−5} cm = 0.428 μm. With N_{A}x_{p} = N_{D}x_{n}, x_{n} = 5x_{p}. Thus x_{p} = 0.0714 μm and x_{n} = 0.357 μm.
+> The field points from the positively charged n side to the negatively charged p side. E(0) = −qN_{D}x_{n}/ε_{Si} = −3.31 × 10^{4} V/cm.
+@ Forward and reverse depletion capacitance
+An abrupt Si junction has N_{A} = 3.00 × 10^{16}, N_{D} = 6.00 × 10^{15} cm^{−3}, and area 3.00 × 10^{−4} cm² at 300 K. Find the depletion width and total depletion capacitance at 0.350 V forward bias and at 5.00 V reverse bias. Use the depletion approximation for both.
+> The dopings give V_{bi} = 0.710 V and N_{eff} = 5.00 × 10^{15} cm^{−3}. The depletion drops are 0.710−0.350 = 0.360 V in forward bias and 0.710+5.00 = 5.710 V in reverse bias.
+> Substitute each drop into W = √[2ε_{Si}V_{dep}/(qN_{eff})]. The widths are 0.305 μm forward and 1.21 μm reverse.
+> Use total C_{j} = ε_{Si}A/W, with W in cm. C_{j} = 10.2 pF forward and 2.56 pF reverse.
+@ Extract doping and built-in potential from C–V
+For a one-sided abrupt Si junction at 300 K with area 2.50 × 10^{−4} cm², the graph gives 1/C_{j}² = 3.60 × 10^{22} F^{−2} at V_{R} = 1.00 V and 1.16 × 10^{23} F^{−2} at V_{R} = 5.00 V. C_{j} is the total capacitance. Find the lighter doping and V_{bi}.
+> The slope m = (1.16 × 10^{23} − 3.60 × 10^{22})/(5.00−1.00) = 2.00 × 10^{22} F^{−2}V^{−1}.
+> Use 1/C_{j}² = 2(V_{bi}+V_{R})/(qε_{Si}A²N_{eff}). Thus N_{eff} = 2/(qε_{Si}A²m) = 9.65 × 10^{15} cm^{−3}, which is the light-side doping in the one-sided model.
+> Solve V_{bi} = (1/C_{j}²)/m − V_{R} at 1.00 V. V_{bi} = 1.80 − 1.00 = 0.800 V.
+@ Reach-through in a finite n layer
+An abrupt Si p⁺n junction at 300 K has N_{A} = 2.00 × 10^{17} and N_{D} = 8.00 × 10^{15} cm^{−3}. The n layer is 1.50 μm thick. Assuming avalanche does not occur first, find the reverse voltage at which the depletion region first reaches the back of the n layer.
+> Set x_{n} = 1.50 μm. Charge balance gives x_{p} = (N_{D}/N_{A})x_{n} = 0.0600 μm, so W = 1.56 μm.
+> N_{eff} = 7.69 × 10^{15} cm^{−3}. Rearrange W² = 2ε_{Si}(V_{bi}+V_{R})/(qN_{eff}) to get V_{dep} = 14.48 V.
+> V_{bi} = V_{T} ln(N_{A}N_{D}/n_{i}²) ≈ 0.766 V. Subtract V_{bi} from V_{dep} to get V_{R} = 13.7 V.
+@ Maximum allowed reverse voltage
+A 300 K abrupt GaAs junction has N_{A} = 4.00 × 10^{16}, N_{D} = 3.00 × 10^{15}, and n_{i} = 1.80 × 10^{6} cm^{−3}. Use ε_{GaAs} = 13.1ε_{0}. The peak-field magnitude must stay at or below 8.00 × 10^{4} V/cm. Find the largest permitted applied reverse voltage.
+> N_{eff} = 2.79 × 10^{15} cm^{−3} and V_{bi} = V_{T} ln(N_{A}N_{D}/n_{i}²) = 1.167 V.
+> Combine |E_{max}| = qN_{eff}W/ε and V_{dep} = |E_{max}|W/2. Then V_{dep} = ε|E_{max}|²/(2qN_{eff}) = 8.30 V.
+> The applied reverse voltage is V_{R} = V_{dep} − V_{bi} = 7.13 V.
+@ Find doping from a peak-field limit [E3]
+A Si abrupt junction at 300 K has N_{A} = 1.50 × 10^{17} cm^{−3}. At V_{R} = 18.0 V, the peak field is to be exactly 1.90 × 10^{5} V/cm. Find N_{D} and total W. Start with V_{bi} = 0.750 V and update it using your calculated doping.
+> Combine the peak field and depletion drop to get N_{eff} = ε_{Si}|E_{max}|²/[2q(V_{bi}+V_{R})]. The initial value is 6.22 × 10^{15} cm^{−3}.
+> Rearrange 1/N_{eff} = 1/N_{A} + 1/N_{D}. The first pass gives N_{D} = 6.49 × 10^{15} cm^{−3}.
+> Recalculate V_{bi} = V_{T} ln(N_{A}N_{D}/n_{i}²) = 0.754 V. The updated N_{D} still rounds to 6.49 × 10^{15} cm^{−3}. W = 2(V_{bi}+V_{R})/|E_{max}| = 1.97 μm.
+@ Linearly graded junction and varactor tuning
+A symmetric, linearly graded Si junction has net doping N_{D}−N_{A} = ax with a = 2.00 × 10^{20} cm^{−4}, V_{bi} = 0.700 V, and area 3.00 × 10^{−4} cm². Calculate the depletion width and capacitance at 0 and 4.50 V reverse bias. Find the corresponding resonant frequencies with an ideal parallel 680 nH inductor and negligible parasitics.
+> For a symmetric linear grading, integrating Poisson’s equation gives V_{dep} = qaW³/(12ε_{Si}). With V_{dep} = 0.700 and 5.20 V, the widths are 0.647 and 1.26 μm.
+> C_{j} = ε_{Si}A/W gives 4.80 and 2.46 pF.
+> f = 1/[2π√(LC_{j})]. Using H and F in the LC expression gives 88.1 and 123 MHz.
+## Minority injection and diode current | Chapter 8
+@ Depletion-edge injection and profiles
+An ideal long-base Si diode at 300 K has N_{A} = 8.00 × 10^{16} and N_{D} = 2.00 × 10^{16} cm^{−3}, with V_{A} = 0.560 V. For holes on the n side, D_{p} = 12.0 cm²/s and τ_{p} = 0.800 μs. For electrons on the p side, D_{n} = 28.0 cm²/s and τ_{n} = 0.600 μs. Find both excess edge concentrations and both total minority concentrations 20.0 μm into their respective neutral regions. Check low injection.
+> Calculate p_{n0} = n_{i}²/N_{D} = 1.125 × 10^{4} and n_{p0} = n_{i}²/N_{A} = 2.813 × 10^{3} cm^{−3}. Use F = exp(V_{A}/V_{T}) − 1 = 2.456 × 10^{9}.
+> The edge excesses are Δp_{n}(0) = p_{n0}F = 2.76 × 10^{13} and Δn_{p}(0) = n_{p0}F = 6.91 × 10^{12} cm^{−3}. These are 0.138% and 0.00863% of their local majority densities, respectively.
+> L_{p} = √(D_{p}τ_{p}) = 31.0 μm and L_{n} = √(D_{n}τ_{n}) = 41.0 μm. Multiply each edge excess by exp(−20.0 μm/L) and add its own equilibrium minority density. The totals are p_{n} ≈ 1.45 × 10^{13} and n_{p} ≈ 4.24 × 10^{12} cm^{−3}.
+@ Ideal diode current from both carrier contributions
+An ideal long-base Si diode at 300 K has N_{A} = 5.00 × 10^{16}, N_{D} = 1.00 × 10^{16} cm^{−3}, and area 4.00 × 10^{−4} cm². Use D_{p} = 8.00, D_{n} = 20.0 cm²/s, τ_{p} = 1.50 μs, and τ_{n} = 0.500 μs. At V_{A} = +0.540 V, calculate the hole and electron contributions to J at their respective depletion edges and the total current. Then find I at V_{A} = −1.00 V, before breakdown.
+> L_{p} = 0.00346 cm and L_{n} = 0.00316 cm. The local equilibrium minorities are p_{n0} = 2.25 × 10^{4} and n_{p0} = 4.50 × 10^{3} cm^{−3}.
+> Use the gradients of the edge excesses to obtain the saturation terms qD_{p}p_{n0}/L_{p} = 8.32 × 10^{−12} and qD_{n}n_{p0}/L_{n} = 4.56 × 10^{−12} A/cm².
+> The forward factor exp(0.540/0.0259) − 1 is 1.13 × 10^{9}. Multiply each term by that factor to obtain J_{p} = 9.44 mA/cm² and J_{n} = 5.17 mA/cm². I = A(J_{p}+J_{n}) = 5.85 μA.
+> At −1.00 V, exp(V_{A}/V_{T}) is negligible. I ≈ −A(J_{s,p}+J_{s,n}) = −5.15 fA in this ideal diffusion model.
+@ Semilog diode I–V slope
+At 300 K a diode carries 0.120 mA at 0.500 V and 1.20 mA at 0.590 V. Assume both points lie in one exponential region where I ≈ I_{S} exp[V/(ηV_{T})]. Find the measured mV per decade, the ideality factor η, and the voltage increase for one current decade if η = 1.
+> The current ratio is 1.20/0.120 = 10, which is one decade. The measured voltage difference is 0.090 V, or 90.0 mV/decade.
+> Taking the ratio of exponentials gives ln 10 = 0.090/(ηV_{T}). Thus η = 0.090/(0.0259 ln 10) = 1.51.
+> With η = 1, a current decade requires V_{T} ln 10 = 59.6 mV at 300 K.

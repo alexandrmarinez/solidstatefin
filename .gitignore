@@ -1,0 +1,6 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+study/practice/barrier.png
+study/practice/cv.png
